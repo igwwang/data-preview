@@ -1,0 +1,69 @@
+{
+  "os10": {
+    "ACCESS_KEY": "12205c45d719594b2c88c76c0ff4df13c2",
+    "SECRET_KEY": "12d9b9ae08be0542e7898d24de30c5d648",
+    "DEFAULT_PARAMS": {
+      "productId": "wtv10",
+      "brandId": "19",
+      "deviceSetId": "10bfa24f235519482a8b9b1c2ad7a3aef6",
+      "deviceType": "WHALEOS_CTV_KTC_AML950D4_2K_MTP_P31",
+      "countryCode": "US",
+      "langCode": "en",
+      "mac": "A8%3A2C%3A3E%3A72%3AEC%3A4C",
+      "functionType": "TvLauncher",
+      "ifGetTvDetail": "1",
+      "iconResolution": "320*180",
+      "terminalType": "TV",
+      "sn": "",
+      "appVersion": "2000800",
+      "androidVersion": "13",
+      "osType": "AOSP",
+      "clientIp": "45.86.202.30"
+    }
+  },
+  "osa": {
+    "ACCESS_KEY": "12205c45d719594b2c88c76c0ff4df13c2",
+    "SECRET_KEY": "12d9b9ae08be0542e7898d24de30c5d648",
+    "DEFAULT_PARAMS": {
+      "productId": "wm100",
+      "brandId": "25",
+      "deviceSetId": "10bfa24f235519482a8b9b1c2ad7a3aef6",
+      "deviceType": "WHALEOS_Toptech_BOE_AML962D4_4K_MTP_P6",
+      "countryCode": "US",
+      "langCode": "en",
+      "mac": "60:66:82:36:48:bd",
+      "functionType": "TvLauncher",
+      "ifGetTvDetail": "1",
+      "iconResolution": "320*180",
+      "terminalType": "TV",
+      "sn": "150100384754463452063bce49752b00",
+      "appVersion": "10000442",
+      "androidVersion": "13",
+      "osType": "AOSP",
+      "osVersion": "WhaleOsA",
+      "clientIp": "45.86.201.3"
+    }
+  },
+  "aosp": {
+    "ACCESS_KEY": "12205c45d719594b2c88c76c0ff4df13c2",
+    "SECRET_KEY": "12d9b9ae08be0542e7898d24de30c5d648",
+    "DEFAULT_PARAMS": {
+      "productId": "ktc01",
+      "brandId": "13",
+      "deviceSetId": "10e9be6cd45c7f4e1392f204421d431771",
+      "deviceType": "9633UDVB005",
+      "countryCode": "UZ",
+      "langCode": "uz",
+      "mac": "00:55:66:77:88:01",
+      "functionType": "TvLauncher",
+      "ifGetTvDetail": "1",
+      "iconResolution": "96*96",
+      "terminalType": "TV",
+      "sn": "",
+      "appVersion": "203000",
+      "androidVersion": "14",
+      "osType": "AOSP",
+      "clientIp": "122.10.101.131"
+    }
+  }
+}
